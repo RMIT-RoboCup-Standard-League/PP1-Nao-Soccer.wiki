@@ -1,5 +1,3 @@
-
-***
 Setting up in a Virtual Machine
 Minimum Host System Requirements
 CPU: 2.6Ghz Dual Core
