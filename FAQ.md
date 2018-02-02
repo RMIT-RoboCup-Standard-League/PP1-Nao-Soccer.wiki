@@ -9,5 +9,5 @@ sys.path.append('/home/ubuntu/rUNSWift/ctc/sysroot_legacy/usr/lib/python2.7/site
 
 3. An error was founded in BehaviourAdapter.cpp. The path for alert_pulseaudio.py was incorrect, and I’ve changed it to /home/Ubuntu/rUNSWift/image/home/nao/whistle/alert_pulseaudio.py  
 4. A behaviour module not found issue has been detected. To solve this issue, open the folder in /var/volatile/runswift and remove the file named Visualiser to fix the error.  
-5. A permission denied error was found when creating simulated instances using either sim_run or runswift command. This error was fixed by changing access permissions to /var/volatile/runswift folder. The command has been added in the manual above.  
+5. A permission denied error was found when creating simulated instances using either sim_run or runswift command. This error was fixed by changing access permissions to /var/volatile/runswift folder. The command has been added in the installation manual.  
 
