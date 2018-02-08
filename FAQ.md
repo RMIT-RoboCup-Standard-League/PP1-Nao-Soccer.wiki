@@ -1,5 +1,4 @@
 The installation manual has been tested on Ubuntu 14.02.2, if you encounter any issues using the manual, you may find solutions here, otherwise please raise a issue in [Issue Register](https://github.com/RMIT-RoboCup-Standard-League/PP1-Nao-Soccer/issues).  
-A list of known bugs have been included.
 1. If the error message is “cannot find boost library: no such file” that means all boost libraries are downloaded but not copying to the correct directory. So the following command need to be used:  
 cp $RUNSWIFT_CHECKOUT_DIR/ctc/boost_libs/* $RUNSWIFT_CHECKOUT_DIR/ctc/ctc-linux64-atom-2.1.4.13/boost/lib/
 2. An error was detected in Global.py, which is the runtime python library doesn’t include math module, so I’ve added system path in that file:  
