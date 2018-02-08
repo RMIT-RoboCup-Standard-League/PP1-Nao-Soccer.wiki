@@ -1,6 +1,6 @@
 A list of known bugs have been included here.
 1. If the error message is “cannot find boost library: no such file” that means all boost libraries are downloaded but not copying to the correct directory. So the following command need to be used:  
-cp $RUNSWIFT_CHECKOUT_DIR/ctc/boost_libs/* 
+cp $RUNSWIFT_CHECKOUT_DIR/ctc/boost_libs/* $RUNSWIFT_CHECKOUT_DIR/ctc/ctc-linux64-atom-2.1.4.13/boost/lib/
 2. An error was detected in Global.py, which is the runtime python library doesn’t include math module, so I’ve added system path in that file:  
 import sys  
 sys.path.append('/home/ubuntu/rUNSWift/ctc/sysroot_legacy/usr/lib/python2.7')  
